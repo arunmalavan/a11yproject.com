@@ -797,7 +797,7 @@
 			"url": "https://www.toptal.com/designers/colorfilter/"
 		},
 		{
-			"title": "Contrast Ratio",
+			"title": "ColorXprez Color Contrast Checker", 			"description": "Checks the contrast ratio between text and background colors against WCAG 2 AA and AAA standards, with a live preview.", 			"additional": "ColorXprez", 			"url": "https://colorxprez.com/contrast-checker" 		}, 		{ 			"title": "Contrast Ratio",
 			"description": "Easily calculate color contrast ratios. Passing WCAG was never this easy!",
 			"additional": "Lea Verou",
 			"url": "https://contrast-ratio.com/"
